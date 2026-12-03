@@ -22,6 +22,8 @@ product applications with varying power designs.
 |BM32S2125-1 |VCSEL proximity sensing sensor,70cm|
 |BM32S2127-1 |VCSEL proximity sensing sensor,100cm|
 
+</div> 
+
 This library can be installed via the Arduino Library manager. Search for **BM32S212x-1**. 
 
 Repository Contents
