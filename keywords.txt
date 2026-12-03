@@ -1,0 +1,49 @@
+##############################################
+# Coloring Map For （BM32S212x-1）
+##############################################
+##############################################
+# Classes and Objects (KEYWORD1)
+##############################################
+BM32S212x-1	KEYWORD1
+##############################################
+# Methods and Functions (KEYWORD2)
+##############################################
+begin KEYWORD2	
+distanceLearning	KEYWORD2
+currentLearning	KEYWORD2
+getIRQ	KEYWORD2
+readIRRef	KEYWORD2
+readIRAbs	KEYWORD2
+readIRADC	KEYWORD2
+getModelNumber	KEYWORD2
+getModuleStatus	KEYWORD2
+getProximityLevel	KEYWORD2
+getFWVer	KEYWORD2
+getProximityDebounceTimes	KEYWORD2
+getVCSELDrivingCurrent	KEYWORD2
+getProximityThreshold	KEYWORD2
+getLeavingThreshold	KEYWORD2
+getMaximumHoldTime	KEYWORD2
+getProximityScanCycle	KEYWORD2
+getCalibrationPeriod	KEYWORD2
+get_ABS_REFMode	KEYWORD2
+getEnvironmentLearning	KEYWORD2
+getOPAMagnification	KEYWORD2
+setProximityDebounceTimes	KEYWORD2
+setVCSELDrivingCurrent	KEYWORD2
+setProximityThreshold	KEYWORD2
+setLeavingThreshold	KEYWORD2
+setMaximumHoldTime	KEYWORD2
+setProximityScanCycle	KEYWORD2
+setCalibrationPeriod	KEYWORD2
+set_ABS_REFMode	KEYWORD2
+setEnvironmentLearning	KEYWORD2
+setOPAMagnification	KEYWORD2
+
+##############################################
+# Constants (LITERAL1)
+##############################################	
+CHECK_OK 	LITERAL1 	
+TIMEOUT_ERROR	LITERAL1   
+REFERENCEVALUEMODE	LITERAL1
+ABSOLUTEVALUEMODE	LITERAL1
