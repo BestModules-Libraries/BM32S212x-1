@@ -1,5 +1,5 @@
 <div align=center>
-<img src="https://github.com/BestModules-Libraries/img/blob/main/BM32S212x-1_V1.0.png" width="524" height="240"> 
+<img src="https://github.com/BestModules-Libraries/img/blob/main/BM32S212x-1_V1.0.png" width="335" height="240"> 
 </div> 
 
 BM32S212x-1
